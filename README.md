@@ -22,14 +22,13 @@ My work connects language, structured knowledge and digital engineering, with an
 | [Linguistic-Lab-Platform](https://github.com/mmzerda/Linguistic-Lab-Platform) | Experimental Arabic text processing | Prototype code; validation and documentation under review. |
 | [translation-portfolio](https://github.com/mmzerda/translation-portfolio) | Translation and localization QA | Portfolio scaffold; sample deliverables pending. |
 
-### Independent prototypes in development
+### Applied engineering interests
 
-- **Al-Ayn** — rule-based Arabic root and morphology analysis.
-- **GI-Video** — structured, programmatic video production and output verification.
-- **GI-SVG** — code-driven vector graphics and visual engineering.
-- **GainInsight Connect** — QR campaign tracking and analytics prototype.
+- Arabic linguistic analysis and evaluation of language-processing outputs.
+- Structured data validation and rule-based digital workflows.
+- Programmatic multimedia and vector graphics production.
 
-These prototypes are listed as independent work, not as completed client contracts. Public source code and case studies are not yet available here for all projects.
+These are areas of independent development. Public examples and case studies will be shared selectively after validation and review of disclosure rights. They are not presented as completed client contracts or production-ready products.
 
 ### Community and learning work
 
